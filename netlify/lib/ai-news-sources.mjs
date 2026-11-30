@@ -9,6 +9,6 @@ export const SOURCES = [
   { name: "Google DeepMind", feed: "https://deepmind.google/blog/rss.xml" },
   { name: "Hugging Face", feed: "https://huggingface.co/blog/feed.xml" },
   { name: "GitHub Copilot", feed: "https://github.blog/changelog/label/copilot/feed/" },
-  { name: "Microsoft", feed: "https://blogs.microsoft.com/ai/feed/" },
+  { name: "Microsoft", feed: "https://news.microsoft.com/source/topics/ai/feed/" },
   { name: "AWS", feed: "https://aws.amazon.com/blogs/machine-learning/feed/" },
 ];

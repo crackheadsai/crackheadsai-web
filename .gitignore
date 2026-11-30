@@ -21,3 +21,6 @@ build/
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Vercel local state
+.vercel/

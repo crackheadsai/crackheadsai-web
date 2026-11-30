@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "rewrites": [{ "source": "/feed.json", "destination": "/api/ai-news" }],
+  "schedules": {
+    "ai-news-refresh": {
+      "schedule": "0 7,9,11,13,15,17 * * 1-5",
+      "timezone": "America/Chicago",
+      "path": "/api/ai-news-refresh",
+      "requestMethod": "GET"
+    }
+  }
+}

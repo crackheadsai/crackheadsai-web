@@ -1,8 +1,8 @@
 // Backup AI news job: pulls the newest posts from AI company RSS/Atom feeds into Supabase.
 // A Vercel Schedule in vercel.json runs it on weekdays at 7, 9 and 11 AM and 1, 3 and 5 PM Central.
 // The address is public, so it only runs when Vercel sends the CRON_SECRET password.
-import { SOURCES } from "../netlify/lib/ai-news-sources.mjs";
-import { parseFeed } from "../netlify/lib/ai-news-parse.mjs";
+import { SOURCES } from "../lib/ai-news-sources.js";
+import { parseFeed } from "../lib/ai-news-parse.js";
 import { supabase } from "../lib/supabase.js";
 
 const PER_SOURCE = 10;

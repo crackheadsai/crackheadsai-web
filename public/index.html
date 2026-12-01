@@ -256,8 +256,8 @@ footer .wrap { max-width: 1120px; padding-block: 24px 40px; display: flex; justi
 (function () {
   var DISCORD = 'https://discord.gg/fGbmwPsM93';
   var box = document.getElementById('ev');
-  // /api only exists on the Netlify site. Anywhere else (like a design preview) show a clearly marked sample.
-  var LIVE = /(^|\.)crackheads\.ai$|netlify\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+  // /api only exists on the live Vercel site. Anywhere else (like a design preview) show a clearly marked sample.
+  var LIVE = /(^|\.)crackheads\.ai$|vercel\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
   var SAMPLE = [{ id: 'sample', title: 'Sample meetup', description: 'This is a sample. Real meetups load on the live site.', starts_at: new Date(Date.now() + 7 * 864e5).toISOString(), ends_at: null, image_url: null, attendee_count: 12 }];
   var meetupTime = new Intl.DateTimeFormat('en-US', {
     timeZone: 'America/Chicago', weekday: 'long', month: 'long', day: 'numeric',
@@ -383,7 +383,7 @@ footer .wrap { max-width: 1120px; padding-block: 24px 40px; display: flex; justi
 <script>
 (function () {
   // AI news: reads feed.json ({ generated, items: [{ source, date, title, blurb, url, image, logo }] }), published next to this page.
-  var LIVE = /(^|\.)crackheads\.ai$|netlify\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+  var LIVE = /(^|\.)crackheads\.ai$|vercel\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
   var PAGE = 9;
   var list = document.getElementById('feed'), status = document.getElementById('news-status'),
       moreBtn = document.getElementById('show-more'), dlg = document.getElementById('post-dialog');

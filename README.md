@@ -1,6 +1,6 @@
 # crackheads.ai
 
-The site is moving from Netlify to Vercel. Vercel serves the static landing page from `public/` and runs the functions in `api/`: the AI news feed (`/feed.json`, rewritten to `api/ai-news.js`), the meetup list (`api/events.js`), RSVPs (`api/rsvp.js`), and the weekday backup news job (`api/ai-news-refresh.js`, run by the schedule in `vercel.json`). The old Netlify functions in `netlify/` stay until the move is finished.
+Vercel serves the static landing page from `public/` and runs the functions in `api/`: the AI news feed (`/feed.json`, rewritten to `api/ai-news.js`), the meetup list (`api/events.js`), RSVPs (`api/rsvp.js`), and the weekday backup news job (`api/ai-news-refresh.js`, run by the schedule in `vercel.json`).
 
 ## Local development
 

@@ -12,8 +12,7 @@ desktop.ini
 .vscode/
 .idea/
 
-# Netlify local state and build output
-.netlify/
+# Build output
 node_modules/
 dist/
 build/
